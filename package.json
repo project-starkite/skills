@@ -1,6 +1,6 @@
 {
   "name": "@project-starkite/skills",
-  "version": "0.13.0",
+  "version": "0.13.1",
   "description": "Official agent skills for Starkite automation DSL, Kubernetes, and cloud workflows",
   "keywords": [
     "starkite",
